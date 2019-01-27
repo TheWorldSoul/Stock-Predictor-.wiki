@@ -1,1 +1,1 @@
-Welcome to the Stock-Predictor- wiki!
+<a href="http://tinypic.com?ref=i5ccp0" target="_blank"><img src="http://i65.tinypic.com/i5ccp0.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
